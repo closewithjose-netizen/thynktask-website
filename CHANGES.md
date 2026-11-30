@@ -102,6 +102,77 @@ cargaba Google Fonts.
 
 ---
 
+## Segunda pasada: la home era muy larga
+
+Feedback del usuario al ver el rediseno: demasiada informacion en la landing,
+y cansaba hacer scroll hasta el footer, que es donde estaban el telefono y el
+email. El problema de fondo no era el contenido, era la ruta a la accion.
+
+### El telefono subio al header
+
+`.header-cta` con el numero y el CTA, en las 7 paginas, asi que el contacto se
+alcanza sin hacer scroll. A 375px el numero se queda visible y "Book a call"
+pasa al menu, porque los cuatro elementos no caben en una linea. El wordmark
+lleva `white-space:nowrap`: sin eso se partia en dos lineas y duplicaba el alto
+del header sticky.
+
+### La home se acorto a la mitad
+
+| | Antes (sitio en vivo) | Ahora |
+|---|---|---|
+| Alto a 1280px | 5204px | 2639px |
+| Pantallas de scroll | 5.8 | 2.9 |
+| Donde esta el telefono | pantalla 5.8 | pantalla 0 |
+
+**No se borro nada, se movio todo a `services.html`:**
+
+| Lo que se movio | Detalle |
+|---|---|
+| Las 6 tarjetas de "why" | con su seccion entera |
+| El FAQ (6 preguntas) | **y el `FAQPage` schema con el**, que es obligatorio: ese markup tiene que vivir en la pagina cuyo contenido describe |
+| "How it works" (6 pasos) | sin schema que mover: el proceso no llevaba `HowTo` |
+
+La home enlaza a los tres desde el cierre (`services.html#how-it-works`,
+`services.html#faq`, `services.html`). Ningun enlace ni ancla quedo roto,
+verificado.
+
+La home quedo en: hero, franja de ciudades, "Who we work with", Tahiri, cierre.
+
+### Contraste entre secciones
+
+Los fondos alternan y ya no hay dos iguales seguidas.
+
+- Home: warm → franja blanca → warm → blanco → **banda ink** → footer warm
+- Services: warm → blanco → **pale** → blanco → warm → blanco → **banda ink**
+
+La banda ink (`#1F1B16`) es la unica zona oscura. Navy sigue descartado.
+
+**Regla de color nueva:** sobre la banda ink el texto dorado es el gold
+brillante `#F2C14E` (10.2:1). `--gold-ink` ahi da 3.58:1 y no se usa. Esta
+anotado en el CSS.
+
+### Referencias que se miraron
+
+A peticion del usuario, antes de rediseñar. Provider `curated-design` de
+Alexandria, shelf "minimal".
+
+- **Santal** (santalarch.com): hairlines como estructura, una idea por pantalla.
+- **Tinloof** (tinloof.com): el contacto en un panel fijo, no en el footer.
+  De ahi sale el header con telefono.
+
+Patrones, nada visual copiado.
+
+### Pendiente que esto deja
+
+`services.html` quedo en 6.4 pantallas a 1280px, mas larga de lo que era la
+home original. Recibio tres secciones. Es una pagina de detalle y quien entra
+ahi busca detalle, pero es justo la candidata natural para la **Fase 2** de
+`SEO.md`: partirla en una pagina por servicio, con `services.html` de indice.
+Eso arregla el largo y de paso hace que cada servicio pueda rankear por su
+propio termino.
+
+---
+
 ## Sobre el repo
 
 Confirmado al clonar `closewithjose-netizen/thynktask-website`:
