@@ -3,17 +3,66 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About Tahiri Asencio | Transaction Coordinator in Hampton Roads, VA | ThynkTask</title>
+
+  <title>About Tahiri Asencio | Transaction Coordinator in Hampton Roads, VA | ThynkTask LLC</title>
   <meta name="description" content="Meet Tahiri Asencio, founder of ThynkTask LLC, a real estate transaction coordinator serving agents in Newport News, Hampton, and Hampton Roads, Virginia since 2020.">
-  <meta property="og:title" content="About Tahiri Asencio | Transaction Coordinator in Hampton Roads, VA | ThynkTask">
-  <meta property="og:description" content="Meet Tahiri Asencio, founder of ThynkTask LLC, a real estate transaction coordinator serving agents in Newport News, Hampton, and Hampton Roads, Virginia since 2020.">
-  <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+  <link rel="canonical" href="https://thynktask.com/about.html">
+
+  <meta property="og:site_name" content="ThynkTask LLC">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://thynktask.com/about.html">
+  <meta property="og:title" content="About Tahiri Asencio | Transaction Coordinator in Hampton Roads, VA">
+  <meta property="og:description" content="Meet Tahiri Asencio, founder of ThynkTask LLC, a real estate transaction coordinator serving Hampton Roads, Virginia since 2020.">
+  <meta property="og:image" content="https://thynktask.com/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tahiri Asencio, transaction coordinator at ThynkTask LLC">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="assets/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://thynktask.com/" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://thynktask.com/about.html" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://thynktask.com/about.html#tahiri",
+        "name": "Tahiri Asencio",
+        "jobTitle": "Real Estate Transaction Coordinator",
+        "description": "Founder of ThynkTask LLC and a real estate transaction coordinator since 2020, serving agents, teams, brokerages, and investors across Hampton Roads, Virginia.",
+        "url": "https://thynktask.com/about.html",
+        "telephone": "+1-757-775-9844",
+        "email": "thynktaskllc@gmail.com",
+        "knowsLanguage": ["en", "es"],
+        "worksFor": { "@id": "https://thynktask.com/#business" },
+        "knowsAbout": [
+          "Real estate transaction coordination",
+          "Virginia real estate contracts",
+          "Contract-to-close timelines",
+          "Real estate compliance review",
+          "Pre-listing coordination"
+        ]
+      },
+      {
+        "@type": "AboutPage",
+        "url": "https://thynktask.com/about.html",
+        "mainEntity": { "@id": "https://thynktask.com/about.html#tahiri" },
+        "about": { "@id": "https://thynktask.com/#business" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -21,19 +70,31 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">ThynkTask <span>LLC</span></a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
     <nav class="nav" id="site-nav" aria-label="Main">
       <a href="services.html">Services</a>
-      <a href="about.html">About</a>
+      <a href="about.html" aria-current="page">About</a>
       <a href="transaction-coordinator-newport-news-va.html">Newport News</a>
-      <a class="btn btn-signal" href="contact.html">Book a call</a>
+      <a class="btn btn-gold nav-cta" href="contact.html">Book a call</a>
     </nav>
+
+    <div class="header-cta">
+      <a class="header-phone" href="tel:+17577759844">
+        <span class="header-phone-label">Call or text</span>757-775-9844
+      </a>
+      <a class="btn btn-gold header-book" href="contact.html">Book a call</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    </div>
   </div>
 </header>
 
 <main id="main">
   <section class="page-head">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span>About
+      </nav>
+      <p class="kicker">About</p>
       <h1>Meet Tahiri Asencio</h1>
       <p class="lead">Founder of ThynkTask LLC and real estate transaction coordinator in Hampton Roads, Virginia.</p>
     </div>
@@ -41,21 +102,25 @@
 
   <section class="section">
     <div class="wrap founder">
-      <div class="portrait" role="img" aria-label="Tahiri Asencio, founder of ThynkTask LLC">
-        <!-- Replace with headshot: <img src="assets/tahiri-asencio.jpg" alt="Tahiri Asencio, founder of ThynkTask LLC"> -->
-        <span class="initials-rule" aria-hidden="true"></span>
-        <span aria-hidden="true">TA</span>
+      <div class="portrait">
+        <img src="assets/tahiri-asencio.jpg" width="600" height="750" loading="lazy"
+             alt="Tahiri Asencio, transaction coordinator at ThynkTask LLC">
       </div>
       <div class="prose">
         <p class="pullquote">I handle the transaction so you can do what you do best: negotiate.</p>
-        <p>Most transaction coordinators will tell you they handle the paperwork so you can go sell. I see it differently. Selling gets the client. Negotiating is what protects the deal, and that's where your time and attention pay off, not buried in deadlines, disclosures, and follow-up calls.</p>
-        <p>Hello, I'm Tahiri, the transaction coordinator and owner behind ThynkTask LLC. After six years in customer service and sales management, I started a new career path as a real estate transaction coordinator in 2020, and it's one of the best decisions I've made in my career. My strength is creating streamlined processes that bring peace of mind and win-win outcomes for everyone involved.</p>
+        <p>Most transaction coordinators will tell you they handle the paperwork so you can go sell. I see it differently. Selling gets the client. Negotiating is what protects the deal, and that&rsquo;s where your time and attention pay off, not buried in deadlines, disclosures, and follow-up calls.</p>
+        <p>Hello, I&rsquo;m Tahiri, the transaction coordinator and owner behind ThynkTask LLC. After six years in customer service and sales management, I started a new career path as a real estate transaction coordinator in 2020, and it&rsquo;s one of the best decisions I&rsquo;ve made in my career. My strength is creating streamlined processes that bring peace of mind and win-win outcomes for everyone involved.</p>
         <p>Today I serve agents, teams, brokerages, and investors across Hampton Roads, Virginia. I run your files from start to close: deadlines tracked, documents chased, inspections and closings coordinated, so every ounce of your energy stays where it drives the deal: at the table. I know how tedious the buying and selling process can be and how hectic life gets, so I take pride in being a valuable resource for my clients and keeping everything in order.</p>
-        <p>Inspired by our generation and the ones coming up behind us, I built ThynkTask to help real estate professionals step out of their comfort zone and build the business they've always envisioned.</p>
-        <p><strong>If you're closing steadily and need someone who can own the process without needing to be managed, let's talk.</strong></p>
+        <p>Inspired by our generation and the ones coming up behind us, I built ThynkTask to help real estate professionals step out of their comfort zone and build the business they&rsquo;ve always envisioned.</p>
+
+        <div class="panel">
+          <p class="panel-head">If this sounds like your business</p>
+          <p>If you&rsquo;re closing steadily and need someone who can own the process without needing to be managed, let&rsquo;s talk. <a href="contact.html">Book a discovery call</a>.</p>
+        </div>
+
         <h2>Outside the office</h2>
-        <p>In my free time, you'll find me outdoors with my husband and our two children, taking care of our garden, at the beach, trying local restaurants, at the movie theater, or planning my next house remodeling project. I also love swimming and going to the gym.</p>
-        <p>I'm committed to providing you with the highest level of service, and I look forward to meeting you, building a long-term relationship, and supporting you throughout your real estate journey.</p>
+        <p>In my free time, you&rsquo;ll find me outdoors with my husband and our two children, taking care of our garden, at the beach, trying local restaurants, at the movie theater, or planning my next house remodeling project. I also love swimming and going to the gym.</p>
+        <p>I&rsquo;m committed to providing you with the highest level of service, and I look forward to meeting you, building a long-term relationship, and supporting you throughout your real estate journey.</p>
         <p class="signature">Tahiri Asencio, Founder, ThynkTask LLC</p>
       </div>
     </div>
@@ -73,9 +138,44 @@
     </div>
   </section>
 
-  <section class="section section-dark cta-band">
+  <section class="section section-pale">
     <div class="wrap">
-      <h2>Let's work together</h2>
+      <div class="section-head" id="why">
+        <h2>Why Hampton Roads agents work with ThynkTask</h2>
+        <p class="lead">Every file we touch reflects on you, so we treat it that way.</p>
+      </div>
+      <ul class="values">
+        <li>
+          <h3>Deadlines protected</h3>
+          <p>Inspection, appraisal, financing, and closing dates are tracked from day one and communicated before they become problems.</p>
+        </li>
+        <li>
+          <h3>Your reputation protected</h3>
+          <p>Clients, lenders, title companies, and closing attorneys stay informed at every step, so your clients feel cared for and your referrals keep coming.</p>
+        </li>
+        <li>
+          <h3>Virginia know-how</h3>
+          <p>We work Virginia contracts and Hampton Roads transactions every day, and know how local attorneys, lenders, and title companies operate.</p>
+        </li>
+        <li>
+          <h3>Complex files welcome</h3>
+          <p>New construction, short sales, and deals with many moving pieces are where an organized coordinator matters most.</p>
+        </li>
+        <li>
+          <h3>Compliance-ready files</h3>
+          <p>Documents are collected, reviewed, and organized so your file is complete and broker-ready at closing.</p>
+        </li>
+        <li>
+          <h3>A process that scales with you</h3>
+          <p>One file a month or ten, you get the same consistent process, clear communication, and attention to detail.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section cta-band">
+    <div class="wrap">
+      <h2>Let&rsquo;s work together</h2>
       <p class="lead">I look forward to building a long-term relationship and supporting your business.</p>
       <div class="contact-lines">
         <div><strong>Location</strong>Hampton Roads, VA</div>
@@ -83,7 +183,7 @@
         <div><strong>Phone (text friendly)</strong><a href="tel:+17577759844">757-775-9844</a></div>
         <div><strong>Email</strong><a href="mailto:thynktaskllc@gmail.com">thynktaskllc@gmail.com</a></div>
       </div>
-      <div class="btn-row"><a class="btn btn-signal" href="contact.html">Book a discovery call</a></div>
+      <div class="btn-row"><a class="btn btn-gold" href="contact.html">Book a discovery call</a></div>
     </div>
   </section>
 </main>
@@ -92,22 +192,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h2>ThynkTask LLC</h2>
+        <p class="footer-brand">ThynkTask <span>LLC</span></p>
+        <p class="footer-tag">We handle the transaction. You focus on the negotiation.</p>
         <p>Real estate transaction coordination for agents, teams, brokerages, and investors in Hampton Roads, Virginia.</p>
       </div>
       <div>
-        <h2>Location</h2>
+        <p class="footer-head">Location</p>
         <p>Hampton Roads, VA</p>
-        <h2 style="margin-top:16px">Hours</h2>
+        <p class="footer-head" style="margin-top:16px">Hours</p>
         <p>Monday to Friday<br>9am to 5pm</p>
       </div>
       <div>
-        <h2>Contact</h2>
+        <p class="footer-head">Contact</p>
         <p>Phone: <a href="tel:+17577759844">757-775-9844</a><br>(text friendly)</p>
         <p>Email: <a href="mailto:thynktaskllc@gmail.com">thynktaskllc@gmail.com</a></p>
       </div>
       <div>
-        <h2>Pages</h2>
+        <p class="footer-head">Pages</p>
         <ul>
           <li><a href="services.html">Services</a></li>
           <li><a href="about.html">About</a></li>
@@ -116,7 +217,7 @@
         </ul>
       </div>
     </div>
-    <p class="footer-legal">© 2026 ThynkTask LLC. All rights reserved.</p>
+    <p class="footer-legal">&copy; 2026 ThynkTask LLC. All rights reserved.</p>
   </div>
 </footer>
 <script src="assets/site.js"></script>

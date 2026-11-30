@@ -1,2 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /thank-you.html
+
+Sitemap: https://thynktask.com/sitemap.xml
