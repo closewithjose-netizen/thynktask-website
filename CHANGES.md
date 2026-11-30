@@ -222,6 +222,40 @@ A services nadie llega por accidente.
 
 ---
 
+## Cuarta pasada: "Why agents work with ThynkTask" a About
+
+La tercera pasada dejo el indice de servicios en 5.9 pantallas porque el peso
+estaba en las cuatro secciones compartidas, no en los servicios. Esta mueve la
+mas alta de las cuatro.
+
+**Por que a About y no a otra parte:** esa seccion habla del negocio, no de los
+servicios. En About cierra el recorrido natural de la pagina: quien es ella
+(la historia), como trabaja ("What you can expect"), y que consigues con eso
+("Why agents work with ThynkTask").
+
+Va en fondo pale, lo que ademas separa visualmente las dos rejillas de valores
+que de otro modo quedarian pegadas.
+
+| | Antes | Ahora |
+|---|---|---|
+| `services.html` | 5.9 pantallas | **5.1** |
+| `about.html` | 2.6 pantallas | 3.4 |
+
+Desde el cierre de `services.html` sale un enlace a `about.html#why`, asi que
+la seccion sigue alcanzable desde donde vivia. Nada se borro y no llevaba
+structured data que mover.
+
+### Recorrido de fondos, despues de las cuatro pasadas
+
+Ninguna pagina tiene dos secciones seguidas del mismo fondo.
+
+- **Home**: warm, franja blanca, warm, blanco, banda ink, footer warm
+- **Services**: warm, blanco, pale, warm, blanco, banda ink
+- **About**: warm, blanco, pale, banda ink
+- **Paginas de servicio**: warm, warm, blanco, banda ink
+
+---
+
 ## Sobre el repo
 
 Confirmado al clonar `closewithjose-netizen/thynktask-website`:
