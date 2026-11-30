@@ -173,6 +173,55 @@ propio termino.
 
 ---
 
+## Tercera pasada: services partida por servicio
+
+`services.html` llevaba los cinco servicios en una URL, asi que ninguno podia
+rankear por su termino, y la pagina habia llegado a 6.4 pantallas.
+
+### Cinco paginas nuevas
+
+494&ndash;576 palabras cada una. Cada una con `Service`, `BreadcrumbList` y su
+propio `FAQPage` de 3 preguntas especificas, mas enlaces a las hermanas y de
+vuelta al indice.
+
+El texto que ya existia se conserva literal como la lista "what this covers";
+lo demas es prosa nueva. **Tahiri no la ha revisado.**
+
+Generadas desde una plantilla con el header y el footer sacados del HTML
+existente, para que las 12 paginas no puedan desincronizarse.
+
+### Lo que cambio alrededor
+
+- `services.html` es ahora el indice: cinco tarjetas enlazadas
+- El catalogo de ofertas de `services.html` **y** de `index.html` apunta cada
+  oferta a su pagina
+- `sitemap.xml`: de 5 a 10 URLs
+
+### El largo: se arreglo a medias
+
+El indice solo bajo de **6.4 a 5.9 pantallas**. Medido seccion por seccion, no
+hay una culpable: son ocho secciones de 0.5 a 0.9 pantallas. El bulto no eran
+las descripciones de servicio (esas si se fueron), son las cuatro secciones
+compartidas de detras:
+
+| Seccion | Pantallas |
+|---|---|
+| Included with every file | 0.70 |
+| How it works | 0.76 |
+| Why agents work with us | 0.90 |
+| Frequently asked questions | 0.77 |
+
+Bajarla de verdad pide mover una de esas a otra pagina, que es una decision de
+contenido y no se tomo. Candidatas: "Why agents work with ThynkTask" a
+`about.html` (deja services en ~5.0, pero about queda con dos rejillas de
+valores), o el FAQ a una `faq.html` propia (~5.1, y suma una pagina
+indexable).
+
+Contexto: la queja del usuario era la **landing**, que esta en 2.9 pantallas.
+A services nadie llega por accidente.
+
+---
+
 ## Sobre el repo
 
 Confirmado al clonar `closewithjose-netizen/thynktask-website`:
