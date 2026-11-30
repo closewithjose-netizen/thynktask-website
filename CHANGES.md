@@ -173,6 +173,30 @@ propio termino.
 
 ---
 
+## Tercera pasada: "Why agents work with ThynkTask" a About
+
+Esa seccion hablaba del negocio, no de los servicios, asi que `services.html`
+no era su sitio. En `about.html` cierra el recorrido de la pagina: quien es
+ella (la historia), como trabaja ("What you can expect"), y que consigues con
+eso ("Why agents work with ThynkTask").
+
+Va en fondo pale, lo que ademas separa visualmente las dos rejillas de valores
+que de otro modo quedarian pegadas.
+
+Nada se borro y la seccion no llevaba structured data. El cierre de
+`services.html` enlaza a `about.html#why`, asi que sigue alcanzable desde
+donde vivia.
+
+### Recorrido de fondos
+
+Ninguna pagina tiene dos secciones seguidas del mismo fondo.
+
+- **Home**: warm, franja blanca, warm, blanco, banda ink, footer warm
+- **Services**: warm, blanco, pale, warm, blanco, banda ink
+- **About**: warm, blanco, pale, banda ink
+
+---
+
 ## Sobre el repo
 
 Confirmado al clonar `closewithjose-netizen/thynktask-website`:
