@@ -102,11 +102,29 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 .brand {
   color: var(--ink); text-decoration: none;
   font-weight: bold; font-size: 1.375rem; letter-spacing: -0.3px;
+  white-space: nowrap; flex-shrink: 0;   /* must not wrap: it doubles the sticky header */
 }
 .brand span { font-weight: normal; font-size: 0.9375rem; color: var(--light); margin-left: 5px; }
 .brand:hover { color: var(--ink); }
 
-.nav { display: flex; align-items: center; gap: 28px; }
+.nav { display: flex; align-items: center; gap: 28px; margin-left: auto; }
+
+/* Phone and the CTA live in the header so the contact details are reachable
+   without scrolling to the footer. On a phone the number stays visible and
+   the CTA moves into the menu, because all four do not fit at 375px. */
+.header-cta { display: flex; align-items: center; gap: 16px; flex-shrink: 0; }
+
+.header-phone {
+  display: inline-flex; flex-direction: column; line-height: 1.15;
+  text-decoration: none; color: var(--ink); font-weight: bold;
+  font-size: 1.0625rem; white-space: nowrap;
+}
+.header-phone:hover { color: var(--gold-ink); }
+.header-phone-label {
+  font-size: 0.625rem; font-weight: bold; letter-spacing: 1.2px;
+  text-transform: uppercase; color: var(--gold-ink); margin-bottom: 1px;
+}
+.nav .nav-cta { display: none; }
 .nav a { color: var(--ink); text-decoration: none; font-size: 1rem; }
 .nav a:not(.btn):hover,
 .nav a[aria-current="page"]:not(.btn) {
@@ -248,6 +266,7 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 
 .section { padding: clamp(56px, 8vw, 96px) 0; }
 .section-alt { background: var(--white); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
+.section-pale { background: var(--gold-pale); border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
 .section-head { max-width: 46rem; margin-bottom: 44px; }
 .section-head .lead { margin-bottom: 0; }
 
@@ -337,9 +356,16 @@ p { margin: 0 0 1em; max-width: var(--measure); }
    CTA band — gold-pale panel with a gold edge, as the email's highlight panel
    -------------------------------------------------------------------------- */
 
-.cta-band { background: var(--gold-pale); border-top: 3px solid var(--gold); }
-.cta-band h2 { max-width: 24ch; }
-.cta-band .lead { color: var(--muted); }
+/* The single dark band on the page. Ink, not navy — navy was retired.
+   On ink the BRIGHT gold is the text colour (10.2:1); --gold-ink is only
+   3.58:1 here and must not be used. */
+.cta-band { background: var(--ink); border-top: 3px solid var(--gold); color: #e8e2d8; }
+.cta-band h2 { max-width: 24ch; color: var(--white); }
+.cta-band .lead { color: #c9c2b6; }
+.cta-band .kicker { color: var(--gold); }
+.cta-note { margin: 20px 0 0; font-size: 0.9375rem; color: #c9c2b6; }
+.cta-note a { color: var(--white); text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.cta-note a:hover { text-decoration-color: var(--white); }
 
 .contact-lines {
   display: grid; grid-template-columns: repeat(4, auto);
@@ -353,6 +379,12 @@ p { margin: 0 0 1em; max-width: var(--measure); }
 }
 .contact-lines a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
 .contact-lines a:hover { border-bottom-color: var(--ink); }
+
+/* Same block inside the dark band */
+.cta-band .contact-lines div { color: #e8e2d8; }
+.cta-band .contact-lines strong { color: var(--gold); }
+.cta-band .contact-lines a { color: var(--white); border-bottom-color: var(--gold); }
+.cta-band .contact-lines a:hover { border-bottom-color: var(--white); }
 
 /* --------------------------------------------------------------------------
    Inner-page header
@@ -489,6 +521,16 @@ form.inquiry { background: var(--white); border: 1px solid var(--hairline); bord
 
 @media (max-width: 720px) {
   .nav-toggle { display: inline-block; }
+  .header-cta .header-book { display: none; }   /* no room at 375px */
+  .nav .nav-cta { display: inline-block; }      /* it lives in the menu instead */
+  .header-cta { gap: 10px; }
+  .header-phone { font-size: 0.9375rem; }
+  .header-phone-label { font-size: 0.5625rem; letter-spacing: 1px; }
+  .brand { font-size: 1.0625rem; }
+  .brand span { font-size: 0.75rem; }
+  .nav-toggle { padding: 8px 11px; font-size: 0.9375rem; }
+  .site-header .wrap { min-height: 60px; gap: 10px; }
+  .nav { top: 60px; }
   .nav {
     display: none; position: absolute; top: 70px; left: 0; right: 0;
     background: var(--white); flex-direction: column; align-items: flex-start;

@@ -21,7 +21,7 @@
     return (path || '').split('/').pop().replace(/\.html$/, '') || 'index';
   };
   var here = slug(location.pathname);
-  Array.prototype.forEach.call(document.querySelectorAll('.nav a'), function (a) {
+  Array.prototype.forEach.call(document.querySelectorAll('.nav a, .header-cta a[href]'), function (a) {
     if (slug(a.getAttribute('href')) === here) a.setAttribute('aria-current', 'page');
   });
 
