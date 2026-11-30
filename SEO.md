@@ -106,16 +106,33 @@ Esto no lo puedo resolver desde el codigo.
 pero lo correcto es un 301. Es una Redirect Rule en Cloudflare, no es codigo.
 Sin esto el problema 1.1 queda a medias.
 
-**3.2 — Definir la direccion. Es la palanca mas grande de todas.**
-Hoy el sitio dice "Hampton Roads, VA", que no es una ciudad. Para SEO local
-hace falta una ciudad real y consistente en el sitio, en el schema y en Google
-Business Profile. Decision de Tahiri: que ciudad se publica, y si se publica
-direccion completa o solo ciudad (un perfil de area de servicio, sin direccion
-visible, es valido y comun para quien trabaja desde casa).
+**3.2 — Definir la direccion. DECIDIDO.**
+No se publica direccion. El negocio se opera desde casa y no se quiere
+trafico de clientes alli. La ubicacion publica es **Newport News, Virginia**,
+sin calle.
 
-**3.3 — Reclamar el Google Business Profile.** Para "transaction coordinator
-cerca de mi" y el paquete de mapas, el GBP pesa mas que todo el on-page junto.
-Depende de 3.2.
+Eso lo convierte en un **service-area business**, que es una configuracion
+estandar y soportada, no un apaño. Ya aplicado en el sitio: el campo
+"Location" de todas las paginas dice Newport News, VA, y el schema lleva
+`addressLocality: "Newport News"` sin `streetAddress`.
+
+Ojo con no confundir dos cosas que el sitio ahora distingue bien:
+- **Donde estamos**: Newport News, VA. Es el campo Location y el schema.
+- **A donde servimos**: las 8 ciudades de Hampton Roads. Es `areaServed` y
+  el texto de servicio. **No cambia.**
+
+**3.3 — Reclamar el Google Business Profile.**
+Para "transaction coordinator cerca de mi" y el paquete de mapas, el GBP pesa
+mas que todo el on-page junto.
+
+Hay que crearlo como **service-area business**: en el alta, cuando pregunta
+si los clientes pueden visitar el local, se responde **No**. Google pide una
+direccion para verificar que el negocio existe, pero **no se muestra** en el
+perfil; lo que se ve publicamente son las areas de servicio.
+
+Areas a declarar: las 8 ciudades de `areaServed`. La categoria principal mas
+ajustada es "Real estate consultant" o similar; Google no tiene una categoria
+exacta para transaction coordinator.
 
 **3.4 — Testimonios reales.** El HTML viejo traia la seccion comentada
 esperando citas. Con permiso de los agentes se pueden publicar y marcar con
