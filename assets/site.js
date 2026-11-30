@@ -1,5 +1,8 @@
-// Mobile navigation
+// ThynkTask LLC — site behaviour. Progressive enhancement only.
 (function () {
+  'use strict';
+
+  // --- Mobile navigation ---------------------------------------------------
   var toggle = document.querySelector('.nav-toggle');
   var nav = document.getElementById('site-nav');
   if (toggle && nav) {
@@ -10,19 +13,23 @@
     });
   }
 
-  // Mark the current page in the nav
-  var here = location.pathname.split('/').pop() || 'index.html';
-  document.querySelectorAll('.nav a').forEach(function (a) {
-    if (a.getAttribute('href') === here) a.setAttribute('aria-current', 'page');
+  // --- Mark the current page in the nav ------------------------------------
+  // aria-current is already set in the HTML. This is a fallback that also
+  // copes with the extensionless URLs the host serves (/services, not
+  // /services.html), which the previous version of this script missed.
+  var slug = function (path) {
+    return (path || '').split('/').pop().replace(/\.html$/, '') || 'index';
+  };
+  var here = slug(location.pathname);
+  Array.prototype.forEach.call(document.querySelectorAll('.nav a'), function (a) {
+    if (slug(a.getAttribute('href')) === here) a.setAttribute('aria-current', 'page');
   });
 
-  // Hero timeline: check off completed deadlines one by one (once, on load)
+  // --- Hero timeline: check off completed deadlines one by one -------------
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var items = document.querySelectorAll('.timeline li.done');
-  if (items.length) {
-    items.forEach(function (li, i) {
-      if (reduce) { li.classList.add('checked'); return; }
-      setTimeout(function () { li.classList.add('checked'); }, 450 + i * 420);
-    });
-  }
+  Array.prototype.forEach.call(items, function (li, i) {
+    if (reduce) { li.classList.add('checked'); return; }
+    setTimeout(function () { li.classList.add('checked'); }, 450 + i * 420);
+  });
 })();

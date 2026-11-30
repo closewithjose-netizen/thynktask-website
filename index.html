@@ -3,34 +3,120 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Real Estate Transaction Coordinator in Newport News &amp; Hampton Roads, VA | ThynkTask LLC</title>
-  <meta name="description" content="ThynkTask LLC provides contract-to-close transaction coordination for real estate agents, teams, brokerages, and investors in Newport News, Hampton, and Hampton Roads, Virginia.">
-  <meta property="og:title" content="ThynkTask LLC | Real Estate Transaction Coordinator, Hampton Roads VA">
-  <meta property="og:description" content="We handle the transaction. You focus on the negotiation. Contract-to-close coordination for Hampton Roads agents.">
+
+  <title>Real Estate Transaction Coordinator | Newport News &amp; Hampton Roads, VA | ThynkTask LLC</title>
+  <meta name="description" content="ThynkTask LLC handles contract-to-close transaction coordination for real estate agents, teams, brokerages, and investors across Newport News, Hampton, Norfolk, and greater Hampton Roads, Virginia.">
+  <link rel="canonical" href="https://thynktask.com/">
+
+  <meta property="og:site_name" content="ThynkTask LLC">
+  <meta property="og:locale" content="en_US">
   <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Public+Sans:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet">
+  <meta property="og:url" content="https://thynktask.com/">
+  <meta property="og:title" content="Real Estate Transaction Coordinator | Hampton Roads, VA | ThynkTask LLC">
+  <meta property="og:description" content="We handle the transaction. You focus on the negotiation. Contract-to-close coordination for Hampton Roads agents.">
+  <meta name="twitter:card" content="summary">
+
   <link rel="stylesheet" href="assets/styles.css">
-  <script>document.documentElement.classList.add('js');</script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>document.documentElement.classList.add('js');</script>
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "ThynkTask LLC",
-    "description": "Real estate transaction coordination for agents, teams, brokerages, and investors in Hampton Roads, Virginia.",
-    "telephone": "+1-757-775-9844",
-    "email": "thynktaskllc@gmail.com",
-    "founder": { "@type": "Person", "name": "Tahiri Asencio" },
-    "address": { "@type": "PostalAddress", "addressRegion": "VA", "addressLocality": "Hampton Roads", "addressCountry": "US" },
-    "areaServed": ["Newport News, VA", "Hampton, VA", "Norfolk, VA", "Virginia Beach, VA", "Chesapeake, VA", "Suffolk, VA", "Williamsburg, VA", "Yorktown, VA"],
-    "openingHoursSpecification": [{
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00", "closes": "17:00"
-    }],
-    "serviceType": "Real Estate Transaction Coordination"
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://thynktask.com/#business",
+        "name": "ThynkTask LLC",
+        "url": "https://thynktask.com/",
+        "description": "Real estate transaction coordination for agents, teams, brokerages, and investors in Hampton Roads, Virginia.",
+        "slogan": "We handle the transaction. You focus on the negotiation.",
+        "telephone": "+1-757-775-9844",
+        "email": "thynktaskllc@gmail.com",
+        "priceRange": "$$",
+        "currenciesAccepted": "USD",
+        "foundingDate": "2020",
+        "founder": { "@id": "https://thynktask.com/about.html#tahiri" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "VA",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          { "@type": "City", "name": "Newport News", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Hampton", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Norfolk", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Virginia Beach", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Chesapeake", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Suffolk", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Williamsburg", "containedInPlace": { "@type": "State", "name": "Virginia" } },
+          { "@type": "City", "name": "Yorktown", "containedInPlace": { "@type": "State", "name": "Virginia" } }
+        ],
+        "openingHoursSpecification": [{
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "17:00"
+        }],
+        "serviceType": "Real Estate Transaction Coordination",
+        "knowsLanguage": ["en", "es"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Transaction coordination services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Buyer side: contract to close" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seller side: contract to close" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Seller side with pre-listing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Dual agency coordination" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Compliance review" } }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://thynktask.com/#website",
+        "url": "https://thynktask.com/",
+        "name": "ThynkTask LLC",
+        "inLanguage": "en-US",
+        "publisher": { "@id": "https://thynktask.com/#business" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://thynktask.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What does a real estate transaction coordinator do?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A transaction coordinator manages the administrative side of a real estate deal after a contract is ratified: tracking deadlines, collecting documents and signatures, communicating with lenders, title companies, and attorneys, and keeping the file compliant through closing. You stay the face of the deal; we handle the details behind it." }
+          },
+          {
+            "@type": "Question",
+            "name": "What areas do you serve?",
+            "acceptedAnswer": { "@type": "Answer", "text": "We serve agents throughout Hampton Roads, Virginia, including Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, Suffolk, Williamsburg, and Yorktown." }
+          },
+          {
+            "@type": "Question",
+            "name": "When should I send you my file?",
+            "acceptedAnswer": { "@type": "Answer", "text": "As soon as the contract is ratified. The earlier we start, the sooner every deadline is on the calendar and every party is in the loop. For listings, our pre-listing service can start before the property hits the market." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you handle new construction and short sales?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. Complex transactions with extra parties, longer timelines, and more documents are where an organized coordinator adds the most value." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you work with teams and brokerages?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. We work with solo agents, teams, brokerages, and investors, and our process stays consistent whether you send one file or many." }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does a transaction coordinator cost?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Pricing depends on the service you need and your monthly transaction volume. Tell us what you are closing and we will put together the right fit for your business." }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -45,7 +131,7 @@
       <a href="services.html">Services</a>
       <a href="about.html">About</a>
       <a href="transaction-coordinator-newport-news-va.html">Newport News</a>
-      <a class="btn btn-signal" href="contact.html">Book a call</a>
+      <a class="btn btn-gold" href="contact.html">Book a call</a>
     </nav>
   </div>
 </header>
@@ -54,11 +140,11 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="kicker">Real estate transaction coordinator for Hampton Roads, Virginia</p>
+        <p class="kicker">Real estate transaction coordinator &middot; Hampton Roads, Virginia</p>
         <h1>We handle the transaction. You focus on the negotiation.</h1>
         <p class="lead">Selling gets the client. Negotiating protects the deal. ThynkTask runs your files from contract to close, so your time and energy stay where they drive the deal: at the table.</p>
         <div class="btn-row">
-          <a class="btn btn-signal" href="contact.html">Book a discovery call</a>
+          <a class="btn btn-gold" href="contact.html">Book a discovery call</a>
           <a class="btn btn-ghost" href="services.html">See services</a>
         </div>
       </div>
@@ -68,6 +154,10 @@
           <span class="file-title">Sample file: Newport News resale</span>
           <span class="file-tag">Example</span>
         </header>
+
+        <div class="file-bar" role="presentation"><span style="width:50%"></span></div>
+        <p class="file-step"><span>Progress</span> <span>Step 4 of 6</span></p>
+
         <ol class="timeline">
           <li class="done"><span class="mark" aria-hidden="true"></span><span class="what">Contract ratified</span><span class="when">Day 0</span></li>
           <li class="done"><span class="mark" aria-hidden="true"></span><span class="what">Earnest money delivered</span><span class="when">Day 3</span></li>
@@ -76,14 +166,14 @@
           <li><span class="mark" aria-hidden="true"></span><span class="what">Financing contingency</span><span class="when">Day 25</span></li>
           <li><span class="mark" aria-hidden="true"></span><span class="what">Clear to close</span><span class="when">Day 30</span></li>
         </ol>
-        <p class="file-foot">Every date tracked, every party reminded before it's due.</p>
+        <p class="file-foot">Every date tracked, every party reminded before it&rsquo;s due.</p>
       </div>
     </div>
   </section>
 
   <div class="area-strip">
     <div class="wrap">
-      <p>Serving agents in Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, Suffolk, Williamsburg, and Yorktown.</p>
+      <p><strong>Serving agents in</strong> <a href="transaction-coordinator-newport-news-va.html">Newport News</a>, Hampton, Norfolk, Virginia Beach, Chesapeake, Suffolk, Williamsburg, and Yorktown.</p>
     </div>
   </div>
 
@@ -129,12 +219,12 @@
         <p class="lead">A clear, repeatable process, so you always know where your file stands.</p>
       </div>
       <ol class="steps">
-        <li><h3>Send the contract</h3><p>Share the ratified contract and key contacts. That's all we need to start.</p></li>
+        <li><h3>Send the contract</h3><p>Share the ratified contract and key contacts. That&rsquo;s all we need to start.</p></li>
         <li><h3>Timeline built</h3><p>We map every contingency and deadline and share it with you and all parties.</p></li>
         <li><h3>Parties coordinated</h3><p>We work with lenders, title, attorneys, inspectors, and the other agent to keep things moving.</p></li>
         <li><h3>You stay informed</h3><p>Regular status updates mean you never have to chase your own file.</p></li>
         <li><h3>Compliance check</h3><p>Documents are reviewed for completeness and signatures before closing.</p></li>
-        <li><h3>Clear to close</h3><p>Closing is confirmed, the file is wrapped, and you're on to the next deal.</p></li>
+        <li><h3>Clear to close</h3><p>Closing is confirmed, the file is wrapped, and you&rsquo;re on to the next deal.</p></li>
       </ol>
     </div>
   </section>
@@ -172,19 +262,14 @@
         <h2>Meet Tahiri Asencio</h2>
         <p class="pullquote">I handle the transaction so you can do what you actually do best: negotiate.</p>
         <p>Most transaction coordinators will tell you they handle the paperwork so you can go sell. I see it differently. A real estate transaction coordinator since 2020, I run your files start to close: deadlines tracked, documents chased, inspections and closings coordinated.</p>
-        <p><strong>If you're closing steadily and need someone who can own the process without needing to be managed, let's talk.</strong></p>
-        <a class="btn btn-dark" href="about.html">Read my story</a>
+        <p><strong>If you&rsquo;re closing steadily and need someone who can own the process without needing to be managed, let&rsquo;s talk.</strong></p>
+        <div class="btn-row"><a class="btn btn-ghost" href="about.html">Read my story</a></div>
       </div>
     </div>
   </section>
 
   <!-- Testimonials: add real quotes from current agents here before enabling.
-  <section class="section">
-    <div class="wrap">
-      <h2>What agents say</h2>
-    </div>
-  </section>
-  -->
+       Wrap each in schema.org Review markup once the quotes are approved. -->
 
   <section class="section">
     <div class="wrap">
@@ -198,11 +283,11 @@
         </details>
         <details>
           <summary>What areas do you serve?</summary>
-          <p>We serve agents throughout Hampton Roads, Virginia, including Newport News, Hampton, Norfolk, Virginia Beach, Chesapeake, Suffolk, Williamsburg, and Yorktown.</p>
+          <p>We serve agents throughout Hampton Roads, Virginia, including <a href="transaction-coordinator-newport-news-va.html">Newport News</a>, Hampton, Norfolk, Virginia Beach, Chesapeake, Suffolk, Williamsburg, and Yorktown.</p>
         </details>
         <details>
           <summary>When should I send you my file?</summary>
-          <p>As soon as the contract is ratified. The earlier we start, the sooner every deadline is on the calendar and every party is in the loop. For listings, our pre-listing service can start before the property hits the market.</p>
+          <p>As soon as the contract is ratified. The earlier we start, the sooner every deadline is on the calendar and every party is in the loop. For listings, our <a href="services.html">pre-listing service</a> can start before the property hits the market.</p>
         </details>
         <details>
           <summary>Do you handle new construction and short sales?</summary>
@@ -212,14 +297,18 @@
           <summary>Do you work with teams and brokerages?</summary>
           <p>Yes. We work with solo agents, teams, brokerages, and investors, and our process stays consistent whether you send one file or many.</p>
         </details>
+        <details>
+          <summary>How much does a transaction coordinator cost?</summary>
+          <p>Pricing depends on the service you need and your monthly transaction volume. Tell us what you&rsquo;re closing and we&rsquo;ll put together the right fit for your business. <a href="contact.html">Request pricing</a>.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <section class="section section-dark cta-band">
+  <section class="section cta-band">
     <div class="wrap">
       <h2>Ready to take transactions off your plate?</h2>
-      <p class="lead">Let's talk about your business, your volume, and how ThynkTask can support you.</p>
+      <p class="lead">Let&rsquo;s talk about your business, your volume, and how ThynkTask can support you.</p>
       <div class="contact-lines">
         <div><strong>Location</strong>Hampton Roads, VA</div>
         <div><strong>Hours</strong>Monday to Friday, 9am to 5pm</div>
@@ -227,7 +316,7 @@
         <div><strong>Email</strong><a href="mailto:thynktaskllc@gmail.com">thynktaskllc@gmail.com</a></div>
       </div>
       <div class="btn-row">
-        <a class="btn btn-signal" href="contact.html">Book a discovery call</a>
+        <a class="btn btn-gold" href="contact.html">Book a discovery call</a>
       </div>
     </div>
   </section>
@@ -237,22 +326,23 @@
   <div class="wrap">
     <div class="footer-grid">
       <div>
-        <h2>ThynkTask LLC</h2>
+        <p class="footer-brand">ThynkTask <span>LLC</span></p>
+        <p class="footer-tag">We handle the transaction. You focus on the negotiation.</p>
         <p>Real estate transaction coordination for agents, teams, brokerages, and investors in Hampton Roads, Virginia.</p>
       </div>
       <div>
-        <h2>Location</h2>
+        <p class="footer-head">Location</p>
         <p>Hampton Roads, VA</p>
-        <h2 style="margin-top:16px">Hours</h2>
+        <p class="footer-head" style="margin-top:16px">Hours</p>
         <p>Monday to Friday<br>9am to 5pm</p>
       </div>
       <div>
-        <h2>Contact</h2>
+        <p class="footer-head">Contact</p>
         <p>Phone: <a href="tel:+17577759844">757-775-9844</a><br>(text friendly)</p>
         <p>Email: <a href="mailto:thynktaskllc@gmail.com">thynktaskllc@gmail.com</a></p>
       </div>
       <div>
-        <h2>Pages</h2>
+        <p class="footer-head">Pages</p>
         <ul>
           <li><a href="services.html">Services</a></li>
           <li><a href="about.html">About</a></li>
@@ -261,7 +351,7 @@
         </ul>
       </div>
     </div>
-    <p class="footer-legal">© 2026 ThynkTask LLC. All rights reserved.</p>
+    <p class="footer-legal">&copy; 2026 ThynkTask LLC. All rights reserved.</p>
   </div>
 </footer>
 <script src="assets/site.js"></script>
