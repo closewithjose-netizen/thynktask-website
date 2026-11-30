@@ -197,6 +197,59 @@ Ninguna pagina tiene dos secciones seguidas del mismo fondo.
 
 ---
 
+## Esta rama: services partida por servicio
+
+> **Pendiente de revision:** la prosa de las cinco paginas de servicio la
+> escribio Claude. No inventa datos del negocio, pero **Tahiri no la ha
+> revisado**. No deberia publicarse sin que ella la lea.
+
+`services.html` llevaba los cinco servicios en una URL, asi que ninguno podia
+rankear por su termino, y la pagina habia llegado a 6.4 pantallas.
+
+### Cinco paginas nuevas
+
+494&ndash;576 palabras cada una, con `Service`, `BreadcrumbList` y su propio
+`FAQPage` de 3 preguntas especificas, mas enlaces a las hermanas y de vuelta
+al indice.
+
+- `buyer-side-transaction-coordinator-va.html`
+- `listing-transaction-coordinator-va.html`
+- `pre-listing-coordination-va.html`
+- `dual-agency-transaction-coordinator-va.html`
+- `real-estate-compliance-review-va.html`
+
+El texto que ya existia se conserva literal como la lista "what this covers";
+lo demas es prosa nueva, la que esta pendiente de revision.
+
+Generadas desde una plantilla con el header y el footer sacados del HTML
+existente, para que las paginas no puedan desincronizarse.
+
+### Lo que cambio alrededor
+
+- `services.html` es ahora el indice: cinco tarjetas enlazadas
+- El catalogo de ofertas de `services.html` **y** de `index.html` apunta cada
+  oferta a su pagina
+- `sitemap.xml`: de 5 a 10 URLs
+
+### El largo del indice
+
+Bajo de 6.4 a 5.9 pantallas con la particion, y a **5.1** una vez "Why agents
+work with ThynkTask" se fue a About (eso ya viene en la rama base). El bulto
+no eran las descripciones de servicio sino las secciones compartidas de
+detras.
+
+### DEPENDE DE `redesign/core`
+
+Estas paginas usan `assets/styles.css`, el header y el footer del rediseno.
+**El PR de esta rama va contra `redesign/core`, nunca contra `main`.** Si se
+mergea a main sola, se publican cinco paginas que referencian clases que en
+main no existen.
+
+Cuando `redesign/core` entre a main, este PR se reapunta a `main` desde GitHub
+y entonces si se puede mergear.
+
+---
+
 ## Sobre el repo
 
 Confirmado al clonar `closewithjose-netizen/thynktask-website`:
