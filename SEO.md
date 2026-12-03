@@ -106,16 +106,33 @@ Esto no lo puedo resolver desde el codigo.
 pero lo correcto es un 301. Es una Redirect Rule en Cloudflare, no es codigo.
 Sin esto el problema 1.1 queda a medias.
 
-**3.2 — Definir la direccion. Es la palanca mas grande de todas.**
-Hoy el sitio dice "Hampton Roads, VA", que no es una ciudad. Para SEO local
-hace falta una ciudad real y consistente en el sitio, en el schema y en Google
-Business Profile. Decision de Tahiri: que ciudad se publica, y si se publica
-direccion completa o solo ciudad (un perfil de area de servicio, sin direccion
-visible, es valido y comun para quien trabaja desde casa).
+**3.2 — Definir la direccion. DECIDIDO.**
+No se publica direccion. El negocio se opera desde casa y no se quiere
+trafico de clientes alli. La ubicacion publica es **Newport News, Virginia**,
+sin calle.
 
-**3.3 — Reclamar el Google Business Profile.** Para "transaction coordinator
-cerca de mi" y el paquete de mapas, el GBP pesa mas que todo el on-page junto.
-Depende de 3.2.
+Eso lo convierte en un **service-area business**, que es una configuracion
+estandar y soportada, no un apaño. Ya aplicado en el sitio: el campo
+"Location" de todas las paginas dice Newport News, VA, y el schema lleva
+`addressLocality: "Newport News"` sin `streetAddress`.
+
+Ojo con no confundir dos cosas que el sitio ahora distingue bien:
+- **Donde estamos**: Newport News, VA. Es el campo Location y el schema.
+- **A donde servimos**: las 8 ciudades de Hampton Roads. Es `areaServed` y
+  el texto de servicio. **No cambia.**
+
+**3.3 — Reclamar el Google Business Profile.**
+Para "transaction coordinator cerca de mi" y el paquete de mapas, el GBP pesa
+mas que todo el on-page junto.
+
+Hay que crearlo como **service-area business**: en el alta, cuando pregunta
+si los clientes pueden visitar el local, se responde **No**. Google pide una
+direccion para verificar que el negocio existe, pero **no se muestra** en el
+perfil; lo que se ve publicamente son las areas de servicio.
+
+Areas a declarar: las 8 ciudades de `areaServed`. La categoria principal mas
+ajustada es "Real estate consultant" o similar; Google no tiene una categoria
+exacta para transaction coordinator.
 
 **3.4 — Testimonios reales.** El HTML viejo traia la seccion comentada
 esperando citas. Con permiso de los agentes se pueden publicar y marcar con
@@ -157,17 +174,23 @@ La de Newport News sirve de plantilla: la estructura (intro local → panel de
 angulo propio → que manejamos → con quien trabajamos → como empieza → FAQ →
 tambien cerca) ya esta probada.
 
-### Fase 2 — Paginas por servicio
+### Fase 2 — Paginas por servicio &mdash; HECHA
 
-Hoy los cinco servicios son secciones de una sola pagina. Como paginas propias
-pueden rankear cada una por su termino:
+Los cinco servicios eran secciones de una sola pagina, asi que ninguno podia
+rankear por su termino. Ya tienen pagina propia (494&ndash;576 palabras cada
+una), con `Service`, `BreadcrumbList` y su propio `FAQPage`:
 
 - `buyer-side-transaction-coordinator-va.html`
 - `listing-transaction-coordinator-va.html`
 - `pre-listing-coordination-va.html`
+- `dual-agency-transaction-coordinator-va.html`
 - `real-estate-compliance-review-va.html`
 
-`services.html` se queda como indice que enlaza a las cuatro.
+`services.html` quedo de indice. El sitemap pasó de 5 a 10 URLs.
+
+**Pendiente de revision:** la prosa nueva de esas cinco paginas la escribio
+Claude. Describe el trabajo sin inventar datos del negocio, pero Tahiri no la
+ha leido todavia.
 
 ### Fase 3 — Contenido de apoyo
 
