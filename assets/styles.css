@@ -549,3 +549,125 @@ form.inquiry { background: var(--white); border: 1px solid var(--hairline); bord
   .btn { width: 100%; text-align: center; }
   .nav .btn { width: auto; }
 }
+
+/* ======================================================================
+   SERVICES PAGE RHYTHM
+   The page was five hairline-separated lists stacked on each other, which
+   read as one long block of prose. Each section now has a shape of its
+   own, so the page can be scanned rather than read start to finish.
+   ====================================================================== */
+
+/* A gold hairline above a contrasting section: the break stays visible
+   even where the two backgrounds are close in tone. */
+.section-alt,
+.section-pale { border-top-color: var(--gold); }
+
+/* ---- The five services, as cards -------------------------------------- */
+.service-cards {
+  list-style: none; margin: 0; padding: 0; counter-reset: card;
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: clamp(16px, 2vw, 22px);
+}
+.service-cards li {
+  counter-increment: card;
+  position: relative;                      /* anchors the whole-card link */
+  display: flex; flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--hairline);
+  border-top: 3px solid var(--gold);
+  padding: 22px 22px 20px;
+}
+.service-cards li::before {
+  content: counter(card, decimal-leading-zero);
+  font-size: 0.6875rem; font-weight: bold; letter-spacing: 1.2px;
+  color: var(--gold-ink); margin-bottom: 12px;
+}
+.service-cards h3 { margin: 0 0 8px; font-size: 1.1875rem; }
+.service-cards h3 a { color: var(--ink); text-decoration: none; }
+/* The heading link covers the card, so the whole card is clickable while
+   the accessible name stays just the service name. */
+.service-cards h3 a::after { content: ""; position: absolute; inset: 0; }
+.service-cards p { margin: 0 0 20px; color: var(--muted); font-size: 1rem; }
+.service-cards .card-go {
+  margin-top: auto;
+  font-size: 0.9375rem; font-weight: bold; color: var(--gold-ink);
+}
+.service-cards li:hover,
+.service-cards li:focus-within {
+  background: var(--gold-pale);
+  border-color: var(--edge); border-top-color: var(--gold);
+}
+.service-cards li:hover .card-go,
+.service-cards li:focus-within .card-go {
+  text-decoration: underline; text-decoration-color: var(--gold);
+  text-decoration-thickness: 2px; text-underline-offset: 3px;
+}
+
+/* ---- Included with every file: a coloured dot per item ---------------- */
+.included-grid {
+  list-style: none; margin: 0; padding: 0; max-width: 62rem;
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  gap: 20px clamp(24px, 4vw, 52px);
+}
+.included-grid li { position: relative; padding-left: 28px; color: var(--ink); }
+.included-grid li::before {
+  content: ""; position: absolute; left: 0; top: 0.42em;
+  width: 12px; height: 12px; border-radius: 50%;
+  background: var(--gold);
+}
+/* A tonal ramp off the gold: each dot differs, all stay in one family.
+   Purely decorative, so these are not held to text contrast. */
+.included-grid li:nth-child(1)::before { background: #6b5312; }
+.included-grid li:nth-child(2)::before { background: #8b6f1f; }
+.included-grid li:nth-child(3)::before { background: #b08a26; }
+.included-grid li:nth-child(4)::before { background: #d4a833; }
+.included-grid li:nth-child(5)::before { background: #f2c14e; }
+.included-grid li:nth-child(6)::before { background: #a18d6c; }
+
+/* ---- How it works: a numbered process, not a bulleted list ----------- */
+.steps { gap: clamp(26px, 3vw, 40px) clamp(24px, 4vw, 56px); }
+.steps li { border-top: none; padding: 2px 0 0 50px; position: relative; }
+.steps li::before {
+  content: counter(step);
+  position: absolute; left: 0; top: 0;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--gold); color: var(--ink);
+  display: grid; place-items: center;
+  margin: 0; font-size: 0.9375rem; letter-spacing: 0;
+}
+.steps h3 { margin-bottom: 5px; font-size: 1.0625rem; }
+
+/* ---- FAQ: make the row read as something you can open ---------------- */
+.faq summary:hover { color: var(--gold-ink); }
+.faq summary::after {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--gold-pale); border: 1px solid var(--gold);
+  display: grid; place-items: center;
+  top: 16px; right: 2px;
+  font-size: 1.125rem; line-height: 1;
+}
+.faq summary:hover::after { background: var(--gold); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .service-cards li {
+    transition: transform .15s ease, box-shadow .15s ease,
+                background-color .15s ease, border-color .15s ease;
+  }
+  .service-cards li:hover,
+  .service-cards li:focus-within {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(31, 27, 22, .09);
+  }
+  .faq summary::after { transition: background-color .15s ease; }
+}
+
+@media (max-width: 960px) {
+  .service-cards { grid-template-columns: repeat(2, 1fr); }
+  .included-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 720px) {
+  .service-cards { grid-template-columns: 1fr; }
+  .included-grid { grid-template-columns: 1fr; }
+  .steps { grid-template-columns: 1fr; }
+}
