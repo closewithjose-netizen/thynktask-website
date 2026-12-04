@@ -174,17 +174,23 @@ La de Newport News sirve de plantilla: la estructura (intro local → panel de
 angulo propio → que manejamos → con quien trabajamos → como empieza → FAQ →
 tambien cerca) ya esta probada.
 
-### Fase 2 — Paginas por servicio
+### Fase 2 — Paginas por servicio &mdash; HECHA
 
-Hoy los cinco servicios son secciones de una sola pagina. Como paginas propias
-pueden rankear cada una por su termino:
+Los cinco servicios eran secciones de una sola pagina, asi que ninguno podia
+rankear por su termino. Ya tienen pagina propia (494&ndash;576 palabras cada
+una), con `Service`, `BreadcrumbList` y su propio `FAQPage`:
 
 - `buyer-side-transaction-coordinator-va.html`
 - `listing-transaction-coordinator-va.html`
 - `pre-listing-coordination-va.html`
+- `dual-agency-transaction-coordinator-va.html`
 - `real-estate-compliance-review-va.html`
 
-`services.html` se queda como indice que enlaza a las cuatro.
+`services.html` quedo de indice. El sitemap pasó de 5 a 10 URLs.
+
+**Pendiente de revision:** la prosa nueva de esas cinco paginas la escribio
+Claude. Describe el trabajo sin inventar datos del negocio, pero Tahiri no la
+ha leido todavia.
 
 ### Fase 3 — Contenido de apoyo
 
